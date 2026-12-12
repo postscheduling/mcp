@@ -1,7 +1,7 @@
 {
   "name": "postscheduling",
   "version": "1.0.0",
-  "description": "Connect an MCP client to Postscheduling.com \u2014 schedule social posts from Claude, Cursor, Codex or any MCP tool",
+  "description": "Connect an MCP client to Postscheduling.com — schedule social posts from Claude, Cursor, Codex or any MCP tool",
   "bin": {
     "postscheduling": "bin/postscheduling.mjs"
   },
