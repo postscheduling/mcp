@@ -1,0 +1,32 @@
+{
+  "name": "postscheduling",
+  "version": "1.0.0",
+  "description": "Connect an MCP client to Postscheduling.com \u2014 schedule social posts from Claude, Cursor, Codex or any MCP tool",
+  "bin": {
+    "postscheduling": "bin/postscheduling.mjs"
+  },
+  "type": "module",
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "social-media",
+    "scheduler",
+    "postscheduling"
+  ],
+  "homepage": "https://postscheduling.com/mcp",
+  "bugs": {
+    "url": "https://postscheduling.com/contact"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/postscheduling/mcp.git"
+  }
+}
